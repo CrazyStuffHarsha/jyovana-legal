@@ -68,6 +68,14 @@ Data leaves your phone only in these cases:
 
 4. **Links you open.** For example, the licence link in Settings opens in your browser.
 
+5. **Update checks through Google Play.** When you open the app or come back to it, the app may ask
+   the Google Play Store app on your phone whether a newer version of Jyovana is available. To
+   answer, Google Play uses the app's version number, the parts of the app that are installed and
+   basic details about your phone that Google calls device metadata. The app does not send your
+   birth details or anything you entered. If you choose to update, Google Play downloads and
+   installs the new version. The Google Play Terms of Service and Google's privacy policy apply to
+   this. We do not receive this data.
+
 ## 3. Ads
 This version of the app shows no ads. It does not include any advertising SDK and does not use your advertising ID. If a later version adds ads, we will update this policy before that version is released. We will say which ad provider is used and what data it collects, and you will be able to choose whether to watch rewarded ads.
 
