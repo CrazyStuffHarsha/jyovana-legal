@@ -6,7 +6,7 @@ permalink: /privacy
 
 Jyovana was earlier called Jyotirmala. Only the name has changed.
 
-**Version 1.2** · **Effective date: 11 November 2026** · **Last updated: 10 November 2026**
+**Version 1.2** · **Effective date: 30 December 2026** · **Last updated: 30 December 2026**
 
 This policy covers the Android app **Jyovana** (package `com.atharvaapps.jyovana`). It is published by
 Harsha Bharadwaj, an individual developer trading as Atharva Apps ("Atharva Apps", "we", "us").
